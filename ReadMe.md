@@ -75,6 +75,7 @@ The streak and weekly grid use days with GitHub contributions. The bars count my
 | --- | --- |
 | [Context Lab](https://context-lab-ashen.vercel.app/) | Read a saved Qwen reply, then change the question from a fact about the world to a fact about the supplied text. See when the answer changes. |
 | [LungLens](https://github.com/SOLANKYYY/lunglens) | Compare the classical baseline with our team’s PyTorch model. Both saw the same held-out CT images, and the simpler model scored higher in this experiment. |
+| [Pulse Lab](https://solankyyy-pulse-lab.vercel.app/) | Change the workload to watch a simulated heart rate recover. Then inspect a held-out synthetic case to see which rule the classifier learned. |
 | [My project campus](https://solanki-portfolio-v4.vercel.app/) | Walk through an isometric version of my portfolio, or open the terminal if you’d rather type your way around. |
 
 I work with **Python, MATLAB, PyTorch and ONNX Runtime** for experiments, and **Flask, Next.js, MongoDB and PostgreSQL** for the apps around them. If you’re building an applied AI tool, a data experiment people can play with, or a slightly too-competitive game, I’d love to hear about it. [Get in touch](mailto:om.n.solanki49@gmail.com)
