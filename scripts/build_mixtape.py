@@ -33,7 +33,7 @@ PROJECTS = (
      "#ffbdde", "#ff87b9", '<path d="M9 10h14q4 0 6 8l2 7q-2 4-5 1l-5-5H11l-5 5q-4 3-5-1l2-9q2-6 6-6Z"/><path d="M8 13v6m-3-3h6"/><circle cx="23" cy="15" r="1"/><circle cx="26" cy="18" r="1"/>'),
     ("flat-fork", "Flat & Fork", "Vote on dinner. Hand over", "today’s laundry turn.",
      "#b5edff", "#78d6f2", '<circle cx="18" cy="16" r="8"/><circle cx="18" cy="16" r="5"/><path d="M3 4v9q1 4 3 0V4M4.5 16v12M29 4v24"/>'),
-    ("frameflow", "FrameFlow", "Skip frames. Add delays.", "Watch the pipeline respond.",
+    ("frameflow", "Frame Sampling", "Skip frames. Add delays.", "Watch the pipeline respond.",
      "#c5bdff", "#a9a0fa", '<rect x="11" y="6" width="19" height="15" rx="2"/><path d="M7 10H5v15h20v-2M2 15v13h18"/><path d="m16 10 7 4-7 4z"/>'),
 )
 

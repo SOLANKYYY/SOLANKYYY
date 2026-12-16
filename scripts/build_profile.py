@@ -136,7 +136,7 @@ for i,raw in enumerate(raw_projects):
     subtitle=ps[0]
     links=re.findall(r'\]\((https://github.com/[^)]+)\)',raw)
     tags=next(p.removeprefix('Built with:').strip() for p in ps if p.startswith('Built with:'))
-    short_title={'AgriLens LLM Benchmark':'AgriLens','TraceLens Sysmon Lab':'TraceLens','VeraGate Face Lab':'VeraGate'}.get(title,title)
+    short_title={'AgriLens LLM Benchmark':'AgriLens','Sysmon CTI':'Sysmon CTI','Face Recognition':'Face Recognition'}.get(title,title)
     bg,accent,border=PALETTES[i%4]
     card=f'<rect x="24" y="23" width="60" height="60" rx="16" fill="var(--tint)"/>'
     card+=f'<g transform="translate(30 29)" fill="none" stroke="{accent}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">{icons[i]}</g>'
