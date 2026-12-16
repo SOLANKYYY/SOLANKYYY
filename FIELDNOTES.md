@@ -4,7 +4,7 @@ Six short stops inside my projects. Each starts with something you can check for
 
 **Side A** [Signal Desk](#signal-desk) · [RetinaBridge](#retinabridge) · [AgriLens](#agrilens)
 
-**Side B** [GameArena](#gamearena) · [Flat & Fork](#flat-and-fork) · [FrameFlow](#frameflow)
+**Side B** [GameArena](#gamearena) · [Flat & Fork](#flat-and-fork) · [Frame Sampling](#frame-sampling)
 
 [Back to my profile](https://github.com/SOLANKYYY)
 
@@ -72,7 +72,7 @@ Say you’ve finished one chore and still have another on the board when you lea
 
 Coming home early leaves the day’s handover in place. Tomorrow the normal rotation resumes. The difference between those two moments is exactly what I wanted to capture when I added away status. [See the handover rules and worked checks](https://github.com/SOLANKYYY/flat-and-fork/blob/main/MOBILE-PROFILES-HANDOVER.md)
 
-## FrameFlow
+## Frame Sampling
 
 ### Can a worker catch the next frame?
 
@@ -83,6 +83,6 @@ Set the simulated camera to **30 frames per second** and send every **tenth** fr
 | 100 ms | 30 | 0 |
 | 400 ms | 15 | 15 |
 
-At 400 milliseconds the next frame arrives while the worker is still busy. By the following arrival it is free again. You can trace that pattern in the simulator or read the assertions for those exact settings. [Explore the scheduling logic](https://github.com/SOLANKYYY/frameflow-vision-lab/blob/main/docs/logic.js) · [Read the tests](https://github.com/SOLANKYYY/frameflow-vision-lab/blob/main/tests/test.cjs)
+At 400 milliseconds the next frame arrives while the worker is still busy. By the following arrival it is free again. You can trace that pattern in the simulator or read the assertions for those exact settings. [Explore the scheduling logic](https://github.com/SOLANKYYY/video-frame-sampling-and-scheduling/blob/main/docs/logic.js) · [Read the tests](https://github.com/SOLANKYYY/video-frame-sampling-and-scheduling/blob/main/tests/test.cjs)
 
 [Browse all my public repositories](https://github.com/SOLANKYYY/SOLANKYYY/blob/main/ReadMe.md#repository-directory)
