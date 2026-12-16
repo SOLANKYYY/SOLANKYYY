@@ -23,7 +23,7 @@ The duck in the headphones reviews my code. Excellent listener. Suspiciously few
   <a href="https://github.com/SOLANKYYY/agrilens-llm-benchmark"><img width="245" src="https://raw.githubusercontent.com/SOLANKYYY/SOLANKYYY/main/assets/mixtape/agrilens.svg?v=nightmix-1" alt="A3 · AgriLens LLM Benchmark. Compare two local models on 2,200 crop records."></a>
   <a href="https://github.com/SOLANKYYY/GameArena"><img width="245" src="https://raw.githubusercontent.com/SOLANKYYY/SOLANKYYY/main/assets/mixtape/gamearena.svg?v=nightmix-1" alt="B1 · GameArena. Play seven arcade games in a team tournament."></a>
   <a href="https://github.com/SOLANKYYY/flat-and-fork"><img width="245" src="https://raw.githubusercontent.com/SOLANKYYY/SOLANKYYY/main/assets/mixtape/flat-fork.svg?v=nightmix-1" alt="B2 · Flat &amp; Fork. Vote on dinner. Hand over today’s laundry turn."></a>
-  <a href="https://github.com/SOLANKYYY/frameflow-vision-lab"><img width="245" src="https://raw.githubusercontent.com/SOLANKYYY/SOLANKYYY/main/assets/mixtape/frameflow.svg?v=nightmix-1" alt="B3 · FrameFlow. Skip frames. Add delays. Watch the pipeline respond."></a>
+  <a href="https://github.com/SOLANKYYY/frameflow-vision-lab"><img width="245" src="https://raw.githubusercontent.com/SOLANKYYY/SOLANKYYY/main/assets/mixtape/frameflow.svg?v=nightmix-1" alt="B3 · Video Frame Sampling and Scheduling. Skip frames. Add delays. Watch the pipeline respond."></a>
 </p>
 
 Pick a sleeve to open the repository. If you like seeing how something works, the field notes take you to a specific image, prediction or test from each build. [Read the six field notes](https://github.com/SOLANKYYY/SOLANKYYY/blob/main/FIELDNOTES.md)
@@ -67,15 +67,15 @@ The streak and weekly grid use days with GitHub contributions. The bars count my
 
 **Flat & Fork.** This started with two flatmate questions. What’s for dinner, and whose turn is it to clean up? Residents can vote on a meal and hand over an unfinished chore when someone goes away. The detail I care about is tomorrow morning. Today’s swap lasts for today, and the normal rotation picks up again. [Follow a one-day handover](https://github.com/SOLANKYYY/flat-and-fork/blob/main/MOBILE-PROFILES-HANDOVER.md)
 
-**FrameFlow.** Imagine a camera feeding a worker every tenth frame. What happens when that worker slows down? In the browser simulation, changing one setting from 100 to 400 milliseconds cuts the number of accepted frames from 30 to 15 in the same ten-second run. You can predict the result and check it against the test. [See the scheduling experiment](https://github.com/SOLANKYYY/frameflow-vision-lab/blob/main/tests/test.cjs)
+**Video Frame Sampling and Scheduling.** Imagine a camera feeding a worker every tenth frame. What happens when that worker slows down? In the browser simulation, changing one setting from 100 to 400 milliseconds cuts the number of accepted frames from 30 to 15 in the same ten-second run. You can predict the result and check it against the test. [See the scheduling experiment](https://github.com/SOLANKYYY/frameflow-vision-lab/blob/main/tests/test.cjs)
 
 ## A few more things to try
 
 | Start with | What to look for |
 | --- | --- |
-| [Context Lab](https://context-lab-ashen.vercel.app/) | Read a saved Qwen reply, then change the question from a fact about the world to a fact about the supplied text. See when the answer changes. |
+| [LLM Factuality and Attribution](https://context-lab-ashen.vercel.app/) | Read a saved Qwen reply, then change the question from a fact about the world to a fact about the supplied text. See when the answer changes. |
 | [LungLens](https://github.com/SOLANKYYY/lunglens) | Compare the classical baseline with our team’s PyTorch model. Both saw the same held-out CT images, and the simpler model scored higher in this experiment. |
-| [Pulse Lab](https://solankyyy-pulse-lab.vercel.app/) | Change the workload to watch a simulated heart rate recover. Then inspect a held-out synthetic case to see which rule the classifier learned. |
+| [Heart Rate Recovery with ODEs](https://solankyyy-pulse-lab.vercel.app/) | Change the workload to watch a simulated heart rate recover. Then inspect a held-out synthetic case to see which rule the classifier learned. |
 | [My project campus](https://solanki-portfolio-v4.vercel.app/) | Walk through an isometric version of my portfolio, or open the terminal if you’d rather type your way around. |
 
 I work with **Python, MATLAB, PyTorch and ONNX Runtime** for experiments, and **Flask, Next.js, MongoDB and PostgreSQL** for the apps around them. If you’re building an applied AI tool, a data experiment people can play with, or a slightly too-competitive game, I’d love to hear about it. [Get in touch](mailto:om.n.solanki49@gmail.com)
@@ -90,14 +90,14 @@ I work with **Python, MATLAB, PyTorch and ONNX Runtime** for experiments, and **
 | [RetinaBridge](https://github.com/SOLANKYYY/RetinaBridge) | Retinal-image research prototype with five model grades, Grad-CAM heatmaps and a reviewer’s report. |
 | [AgriLens LLM Benchmark](https://github.com/SOLANKYYY/agrilens-llm-benchmark) | Compares two local language models on the same 2,200 crop records and publishes their individual answers. |
 | [LungLens](https://github.com/SOLANKYYY/lunglens) | Team project comparing a PyTorch CNN with a classical baseline on lung CT images, with results for each class. |
-| [Context Lab](https://github.com/SOLANKYYY/context-lab) | Shows 15 saved Qwen responses to factual questions and questions about a supplied statement. |
-| [VeraGate](https://github.com/SOLANKYYY/veragate-face-lab) | Lets you move two thresholds and see when an OpenCV face recognizer accepts, flags or rejects a match. |
-| [FrameFlow](https://github.com/SOLANKYYY/frameflow-vision-lab) | Simulates frame skipping, processing delays and worker scheduling in a computer-vision pipeline. |
-| [TerraSense](https://github.com/SOLANKYYY/terrasense-crop-lab) | Runs a crop classifier in the browser and compares three models on soil and climate measurements. |
-| [InboxLens](https://github.com/SOLANKYYY/inboxlens-message-lab) | Classifies SMS messages locally and shows which words influence the spam score. |
-| [HomeLens](https://github.com/SOLANKYYY/homelens-housing-lab) | Breaks a housing regression estimate into feature contributions using a synthetic teaching dataset. |
-| [TrendScope](https://github.com/SOLANKYYY/trendscope-market-lab) | Fits trends to historical price CSVs and evaluates them on later observations. |
-| [Health Predictive Analytics](https://github.com/SOLANKYYY/Health-Predictive-Analytics-using-ODE-Modeling-Machine-Learning) | Models heart-rate recovery with differential equations and explores health classification with logistic regression. |
+| [LLM Factuality and Attribution](https://github.com/SOLANKYYY/context-lab) | Shows 15 saved Qwen responses to factual questions and questions about a supplied statement. |
+| [Dual-Threshold Face Recognition](https://github.com/SOLANKYYY/veragate-face-lab) | Lets you move two thresholds and see when an OpenCV face recognizer accepts, flags or rejects a match. |
+| [Video Frame Sampling and Scheduling](https://github.com/SOLANKYYY/frameflow-vision-lab) | Simulates frame skipping, processing delays and worker scheduling in a computer-vision pipeline. |
+| [Crop Classification with Naive Bayes](https://github.com/SOLANKYYY/terrasense-crop-lab) | Runs a crop classifier in the browser and compares three models on soil and climate measurements. |
+| [SMS Spam Detection with TF-IDF](https://github.com/SOLANKYYY/inboxlens-message-lab) | Classifies SMS messages locally and shows which words influence the spam score. |
+| [Housing Price Regression](https://github.com/SOLANKYYY/homelens-housing-lab) | Breaks a housing regression estimate into feature contributions using a synthetic teaching dataset. |
+| [Price Trend Analysis with OLS](https://github.com/SOLANKYYY/trendscope-market-lab) | Fits trends to historical price CSVs and evaluates them on later observations. |
+| [Heart Rate Recovery with ODEs](https://github.com/SOLANKYYY/Health-Predictive-Analytics-using-ODE-Modeling-Machine-Learning) | Models heart-rate recovery with differential equations and explores health classification with logistic regression. |
 
 </details>
 
@@ -107,7 +107,7 @@ I work with **Python, MATLAB, PyTorch and ONNX Runtime** for experiments, and **
 | Repository | What’s inside |
 | --- | --- |
 | [Signal Desk](https://github.com/SOLANKYYY/signal-desk) | Links public threat reports, cited chat answers and investigation notes in a Flask and MongoDB workspace. |
-| [TraceLens](https://github.com/SOLANKYYY/tracelens-sysmon-lab) | Compares what survives when 384-dimensional Windows event embeddings are compressed to 2, 10 or 50 dimensions. |
+| [TraceLens · CTI Dimensionality Reduction for Sysmon Events](https://github.com/SOLANKYYY/tracelens-sysmon-lab) | Compares what survives when 384-dimensional Windows event embeddings are compressed to 2, 10 or 50 dimensions. |
 | [MongoDB experiments](https://github.com/SOLANKYYY/No_Sql_Mongodb_work) | Collects 18 database labs, from document design and indexes to replication and vector search. |
 
 </details>
