@@ -1,97 +1,130 @@
 <picture>
-  <source media="(max-width: 760px)" srcset="assets/halloween/hero-mobile.svg">
-  <img width="100%" src="assets/halloween/hero.svg" alt="Om Solanki, AI and ML, Bengaluru. A Halloween night with his photo in a haunted frame. He teaches machines to see and builds apps around them.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/header-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/header-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/header-dark.svg">
+  <img width="100%" src="assets/pro/header-light.svg" alt="Om Solanki. AI and machine learning student in Bengaluru. I train and evaluate models, then build the web apps that let people try them.">
 </picture>
 
 <p align="center">
-  <a href="https://solanki-portfolio-v4.vercel.app/"><img width="23%" src="assets/halloween/btn-portfolio.svg" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/solanki-om-b89793330/"><img width="23%" src="assets/halloween/btn-linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:om.n.solanki49@gmail.com"><img width="23%" src="assets/halloween/btn-email.svg" alt="Email"></a>
-  <a href="https://x.com/Om_solanki49"><img width="23%" src="assets/halloween/btn-x.svg" alt="X"></a>
+  <a href="https://solanki-portfolio-v4.vercel.app/"><b>Portfolio</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/solanki-om-b89793330/"><b>LinkedIn</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:om.n.solanki49@gmail.com"><b>Email</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://x.com/Om_solanki49"><b>X</b></a>
 </p>
 
-<img width="100%" src="assets/halloween/h-origin.svg" alt="How it started">
+## About
 
+I’m a B.Tech student in Computer Science (AI & ML) at Jain University, Bengaluru. I work mainly in Python and MATLAB, and I like experiments where changing one thing shows what a model really depends on. When a result is worth sharing, I build a web app so others can inspect it.
+
+For one concrete result from each of six builds, read my [field notes](https://github.com/SOLANKYYY/SOLANKYYY/blob/main/FIELDNOTES.md).
+
+## Selected work
+
+<a href="https://github.com/SOLANKYYY/RetinaBridge">
 <picture>
-  <source media="(max-width: 760px)" srcset="assets/halloween/origin-mobile.svg">
-  <img width="100%" src="assets/halloween/origin.svg" alt="B.Tech in CS and AI/ML at Jain University, Bengaluru. Python and MATLAB experiments, then web apps so people can try them.">
-</picture>
-
-<img width="100%" src="assets/halloween/h-house.svg" alt="The haunted house: main projects">
-
-<p align="center">
-  <a href="https://github.com/SOLANKYYY/signal-desk"><img width="49%" src="assets/halloween/signal.svg" alt="Signal Desk: every answer shows its source"></a>
-  <a href="https://github.com/SOLANKYYY/RetinaBridge"><img width="49%" src="assets/halloween/retina.svg" alt="RetinaBridge: retinal image research"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/SOLANKYYY/agrilens-llm-benchmark"><img width="49%" src="assets/halloween/agrilens.svg" alt="AgriLens: two AI models, both wrong"></a>
-  <a href="https://github.com/SOLANKYYY/GameArena"><img width="49%" src="assets/halloween/arcade.svg" alt="GameArena: seven games, one wallet"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/SOLANKYYY/flat-and-fork"><img width="49%" src="assets/halloween/flat.svg" alt="Flat and Fork: meals and chores"></a>
-  <a href="https://github.com/SOLANKYYY/video-frame-sampling-and-scheduling"><img width="49%" src="assets/halloween/frames.svg" alt="Frame sampling: slow the worker and frames vanish"></a>
-</p>
-
-<img width="100%" src="assets/halloween/h-crypt.svg" alt="The crypt: everything else">
-
-<p align="center">
-  <a href="https://github.com/SOLANKYYY/lunglens"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-lunglens-mobile.svg"><img width="32%" src="assets/halloween/t-lunglens.svg" alt="LungLens: Lung CT, team project"></picture></a>
-  <a href="https://context-lab-ashen.vercel.app/"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-llm-factuality-and-attribution-mobile.svg"><img width="32%" src="assets/halloween/t-llm-factuality-and-attribution.svg" alt="LLM Factuality: Does it know, or just read?"></picture></a>
-  <a href="https://solankyyy-pulse-lab.vercel.app/"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-heart-rate-recovery-ode-ml-mobile.svg"><img width="32%" src="assets/halloween/t-heart-rate-recovery-ode-ml.svg" alt="Heart Rate Lab: Watch a heart recover"></picture></a>
-  <a href="https://github.com/SOLANKYYY/dual-threshold-face-recognition"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-dual-threshold-face-recognition-mobile.svg"><img width="32%" src="assets/halloween/t-dual-threshold-face-recognition.svg" alt="Face Recognition: Move two thresholds"></picture></a>
-  <a href="https://github.com/SOLANKYYY/naive-bayes-crop-classification"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-naive-bayes-crop-classification-mobile.svg"><img width="32%" src="assets/halloween/t-naive-bayes-crop-classification.svg" alt="Crop Naive Bayes: Crops from soil data"></picture></a>
-  <a href="https://github.com/SOLANKYYY/tfidf-sms-spam-classification"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-tfidf-sms-spam-classification-mobile.svg"><img width="32%" src="assets/halloween/t-tfidf-sms-spam-classification.svg" alt="Spam Hunter: Which words look spammy"></picture></a>
-  <a href="https://github.com/SOLANKYYY/housing-price-regression"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-housing-price-regression-mobile.svg"><img width="32%" src="assets/halloween/t-housing-price-regression.svg" alt="Housing Prices: What moves a price"></picture></a>
-  <a href="https://github.com/SOLANKYYY/ols-price-trend-analysis"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-ols-price-trend-analysis-mobile.svg"><img width="32%" src="assets/halloween/t-ols-price-trend-analysis.svg" alt="Price Trends: Lines through prices"></picture></a>
-  <a href="https://github.com/SOLANKYYY/cti-sysmon-dimensionality-reduction"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-cti-sysmon-dimensionality-reduction-mobile.svg"><img width="32%" src="assets/halloween/t-cti-sysmon-dimensionality-reduction.svg" alt="Sysmon Vectors: Shrinking event vectors"></picture></a>
-  <a href="https://github.com/SOLANKYYY/No_Sql_Mongodb_work"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-No_Sql_Mongodb_work-mobile.svg"><img width="32%" src="assets/halloween/t-No_Sql_Mongodb_work.svg" alt="MongoDB Labs: 18 database labs"></picture></a>
-  <a href="https://github.com/SOLANKYYY/my-portfolio"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-my-portfolio-mobile.svg"><img width="32%" src="assets/halloween/t-my-portfolio.svg" alt="React Portfolio: An earlier site of mine"></picture></a>
-  <a href="https://github.com/SOLANKYYY/solanki-portfolio-v4"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-solanki-portfolio-v4-mobile.svg"><img width="32%" src="assets/halloween/t-solanki-portfolio-v4.svg" alt="Portfolio City: Isometric city + terminal"></picture></a>
-  <a href="https://github.com/SOLANKYYY/LeetCode-Solutions"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-LeetCode-Solutions-mobile.svg"><img width="32%" src="assets/halloween/t-LeetCode-Solutions.svg" alt="LeetCode: Algorithm solutions"></picture></a>
-  <a href="https://github.com/SOLANKYYY/Boot_camp_1"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-Boot_camp_1-mobile.svg"><img width="32%" src="assets/halloween/t-Boot_camp_1.svg" alt="Web Boot Camp: My early HTML days"></picture></a>
-  <a href="https://github.com/SOLANKYYY/SOLANKYYY"><picture><source media="(max-width: 760px)" srcset="assets/halloween/t-SOLANKYYY-mobile.svg"><img width="32%" src="assets/halloween/t-SOLANKYYY.svg" alt="This Profile: The page you are on"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/SOLANKYYY/SOLANKYYY/blob/main/FIELDNOTES.md"><img width="28%" src="assets/halloween/btn-notes.svg" alt="Field notes"></a>
-  <a href="https://github.com/SOLANKYYY?tab=repositories"><img width="28%" src="assets/halloween/btn-allrepos.svg" alt="All repositories"></a>
-</p>
-
-<img width="100%" src="assets/halloween/h-night.svg" alt="Midnight activity">
-
-<picture>
-  <source media="(max-width: 760px)" srcset="assets/halloween/night-mobile.svg">
-  <img width="100%" src="assets/halloween/night.svg" alt="463 commits on 61 active days, up to 22 Dec 2026">
-</picture>
-
-<details>
-<summary><b>Show my live numbers: streaks, totals and languages</b></summary>
-<br>
-
-<picture>
-  <source media="(max-width: 760px)" srcset="https://solankyyy-profile-mixtape.vercel.app/api/activity?view=activity&amp;layout=mobile">
-  <img width="100%" src="https://solankyyy-profile-mixtape.vercel.app/api/activity?view=activity&amp;layout=wide" alt="Live contribution streaks and commit graph">
-</picture>
-
-<picture>
-  <source media="(max-width: 760px)" srcset="https://solankyyy-profile-mixtape.vercel.app/api/activity?view=totals&amp;layout=mobile">
-  <img width="100%" src="https://solankyyy-profile-mixtape.vercel.app/api/activity?view=totals&amp;layout=wide" alt="Live repository count, stars, forks and languages">
-</picture>
-
-[Read the numbers as text](https://solankyyy-profile-mixtape.vercel.app/api/activity?view=text) · [Contribution calendar](https://github.com/SOLANKYYY#js-contribution-activity-description) · [Public commits](https://github.com/search?q=author%3ASOLANKYYY+user%3ASOLANKYYY+is%3Apublic&type=commits)
-
-</details>
-
-<img width="100%" src="assets/halloween/h-shelf.svg" alt="The witch&#x27;s shelf: my tools">
-
-<picture>
-  <source media="(max-width: 760px)" srcset="assets/halloween/shelf-mobile.svg">
-  <img width="100%" src="assets/halloween/shelf.svg" alt="Tools: Python, PyTorch, MATLAB, ONNX, OpenCV, Flask, Next.js, JavaScript, MongoDB, PostgreSQL">
-</picture>
-
-<a href="mailto:om.n.solanki49@gmail.com">
-<picture>
-  <source media="(max-width: 760px)" srcset="assets/halloween/footer-mobile.svg">
-  <img width="100%" src="assets/halloween/footer.svg" alt="Stay spooky. Say hi: om.n.solanki49@gmail.com">
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/retina-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/retina-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/retina-dark.svg">
+  <img width="100%" src="assets/pro/retina-light.svg" alt="RetinaBridge: Diabetic retinopathy screening from fundus photos, with Grad-CAM overlays for review.">
 </picture>
 </a>
+<p align="right"><a href="https://retina-bridge.vercel.app/">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/SOLANKYYY/RetinaBridge">Source code</a></p>
+
+<a href="https://github.com/SOLANKYYY/signal-desk">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/signal-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/signal-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/signal-dark.svg">
+  <img width="100%" src="assets/pro/signal-light.svg" alt="Signal Desk: Threat reports, original sources and analyst notes in one workspace with a chat assistant.">
+</picture>
+</a>
+<p align="right"><a href="https://signal-desk-xi-seven.vercel.app/">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/SOLANKYYY/signal-desk">Source code</a></p>
+
+<a href="https://github.com/SOLANKYYY/agrilens-llm-benchmark">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/agrilens-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/agrilens-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/agrilens-dark.svg">
+  <img width="100%" src="assets/pro/agrilens-light.svg" alt="AgriLens: Two small local language models asked to name the crop from soil and climate readings.">
+</picture>
+</a>
+<p align="right"><a href="https://agrilens-llm-benchmark.vercel.app/">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/SOLANKYYY/agrilens-llm-benchmark">Source code</a></p>
+
+<a href="https://github.com/SOLANKYYY/lunglens">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/lunglens-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/lunglens-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/lunglens-dark.svg">
+  <img width="100%" src="assets/pro/lunglens-light.svg" alt="LungLens: A neural network compared with a kernel ridge classifier on lung CT images.">
+</picture>
+</a>
+<p align="right"><a href="https://lunglens-seven.vercel.app/">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/SOLANKYYY/lunglens">Source code</a></p>
+
+<a href="https://github.com/SOLANKYYY/GameArena">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/gamearena-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/gamearena-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/gamearena-dark.svg">
+  <img width="100%" src="assets/pro/gamearena-light.svg" alt="GameArena: A timed tournament arcade with seven games and one virtual coin wallet per team.">
+</picture>
+</a>
+<p align="right"><a href="https://gamearena-hollow-house.vercel.app/login">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/SOLANKYYY/GameArena">Source code</a></p>
+
+<a href="https://github.com/SOLANKYYY/flat-and-fork">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/flatfork-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/flatfork-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/flatfork-dark.svg">
+  <img width="100%" src="assets/pro/flatfork-light.svg" alt="Flat &amp; Fork: Meal voting plus kitchen and laundry duties for flatmates and their cooks.">
+</picture>
+</a>
+<p align="right"><a href="https://flat-and-fork.vercel.app/">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/SOLANKYYY/flat-and-fork">Source code</a></p>
+
+## Machine learning experiments
+
+| Project | What it covers | Demo |
+| :--- | :--- | :---: |
+| [**LLM Factuality and Attribution**](https://github.com/SOLANKYYY/llm-factuality-and-attribution) | What a model knows versus what a passage says | [Open&nbsp;↗](https://context-lab-ashen.vercel.app/) |
+| [**Sysmon Dimensionality Reduction**](https://github.com/SOLANKYYY/cti-sysmon-dimensionality-reduction) | Compressing 384-dimensional security event embeddings | [Open&nbsp;↗](https://tracelens-sysmon-lab.vercel.app/) |
+| [**Frame Sampling and Scheduling**](https://github.com/SOLANKYYY/video-frame-sampling-and-scheduling) | What gets dropped when processing is slower than the camera | [Open&nbsp;↗](https://frameflow-vision-lab.vercel.app/) |
+| [**Dual-Threshold Face Recognition**](https://github.com/SOLANKYYY/dual-threshold-face-recognition) | How two distance thresholds change a decision | [Open&nbsp;↗](https://veragate-face-lab.vercel.app/) |
+| [**Heart Rate Recovery**](https://github.com/SOLANKYYY/heart-rate-recovery-ode-ml) | ODE simulation and a classifier on synthetic records | [Open&nbsp;↗](https://solankyyy-pulse-lab.vercel.app/) |
+| [**SMS Spam Detection**](https://github.com/SOLANKYYY/tfidf-sms-spam-classification) | TF-IDF classifier with word-level evidence | [Open&nbsp;↗](https://inboxlens-message-lab.vercel.app/) |
+| [**Crop Classification**](https://github.com/SOLANKYYY/naive-bayes-crop-classification) | Naive Bayes on soil and climate measurements | [Open&nbsp;↗](https://terrasense-crop-lab.vercel.app/) |
+| [**Housing Price Regression**](https://github.com/SOLANKYYY/housing-price-regression) | Feature contributions in a linear estimate | [Open&nbsp;↗](https://homelens-housing-lab.vercel.app/) |
+| [**Price Trend Analysis**](https://github.com/SOLANKYYY/ols-price-trend-analysis) | OLS trend lines tested on later dates | [Open&nbsp;↗](https://trendscope-market-lab.vercel.app/) |
+
+## Web and practice
+
+| Project | What it covers | Demo |
+| :--- | :--- | :---: |
+| [**Interactive Portfolio**](https://github.com/SOLANKYYY/solanki-portfolio-v4) | Isometric campus and terminal (the portfolio linked above) | — |
+| [**React Portfolio**](https://github.com/SOLANKYYY/my-portfolio) | Filterable project catalogue built with Vite | [Open&nbsp;↗](https://my-portfolio-five-pi-51.vercel.app/) |
+| [**MongoDB Experiments**](https://github.com/SOLANKYYY/No_Sql_Mongodb_work) | 18 experiments, from data modelling to sharding | — |
+| [**LeetCode Solutions**](https://github.com/SOLANKYYY/LeetCode-Solutions) | Java solutions organised by topic | — |
+| [**Frontend Bootcamp**](https://github.com/SOLANKYYY/Boot_camp_1) | Early HTML and CSS layout exercises | — |
+| [**Profile Repository**](https://github.com/SOLANKYYY/SOLANKYYY) | The source of this page | — |
+
+## Technical skills
+
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | Python, MATLAB, Java, TypeScript, JavaScript |
+| **Machine learning** | PyTorch, ONNX, OpenCV |
+| **Web** | Flask, Next.js, React |
+| **Data** | MongoDB, PostgreSQL, Supabase |
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/activity-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/activity-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/activity-dark.svg">
+  <img width="100%" src="assets/pro/activity-light.svg" alt="463 commits, 61 active days, 6 day longest streak, 21 public repositories">
+</picture>
+
+<p align="right"><a href="https://github.com/SOLANKYYY#js-contribution-activity-description">Contribution calendar</a> &nbsp;·&nbsp; <a href="https://github.com/search?q=author%3ASOLANKYYY+user%3ASOLANKYYY+is%3Apublic&type=commits">Commit history</a> &nbsp;·&nbsp; <a href="https://solankyyy-profile-mixtape.vercel.app/api/activity?view=text">Live streaks and totals</a></p>
+
+## Contact
+
+Working on an applied AI or data product? I’d be glad to hear about it: [om.n.solanki49@gmail.com](mailto:om.n.solanki49@gmail.com)
