@@ -14,9 +14,27 @@
 
 ## About
 
-I’m a B.Tech student in Computer Science (AI & ML) at Jain University, Bengaluru. I work mainly in Python and MATLAB, and I like experiments where changing one thing shows what a model really depends on. When a result is worth sharing, I build a web app so others can inspect it.
+I’m a B.Tech student in Computer Science (AI & ML) at Jain University, Bengaluru. I’m currently an AI intern at sikka.ai. I work mainly in Python and MATLAB, and I like experiments where changing one thing shows what a model really depends on. When a result is worth sharing, I build a web app so others can inspect it.
 
 For one concrete result from each of six builds, read my [field notes](https://github.com/SOLANKYYY/SOLANKYYY/blob/main/FIELDNOTES.md).
+
+## Experience
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/experience-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/experience-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/experience-dark.svg">
+  <img width="100%" src="assets/pro/experience-light.svg" alt="Experience: AI Intern at sikka.ai; Tech Team Member at Turing Club; Designer at The Cognito Club">
+</picture>
+
+## What I work on
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/focus-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/focus-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/focus-dark.svg">
+  <img width="100%" src="assets/pro/focus-light.svg" alt="Applied machine learning, computer vision, and software and interfaces">
+</picture>
 
 ## Selected work
 
@@ -80,6 +98,15 @@ For one concrete result from each of six builds, read my [field notes](https://g
 </a>
 <p align="right"><a href="https://flat-and-fork.vercel.app/">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/SOLANKYYY/flat-and-fork">Source code</a></p>
 
+## How I approach a project
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/process-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/process-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/process-dark.svg">
+  <img width="100%" src="assets/pro/process-light.svg" alt="Start with the question, make it inspectable, connect the pieces, document and improve">
+</picture>
+
 ## Machine learning experiments
 
 | Project | What it covers | Demo |
@@ -107,12 +134,32 @@ For one concrete result from each of six builds, read my [field notes](https://g
 
 ## Technical skills
 
-| Area | Tools |
-| :--- | :--- |
-| **Languages** | Python, MATLAB, Java, TypeScript, JavaScript |
-| **Machine learning** | PyTorch, ONNX, OpenCV |
-| **Web** | Flask, Next.js, React |
-| **Data** | MongoDB, PostgreSQL, Supabase |
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/toolkit-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/toolkit-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/toolkit-dark.svg">
+  <img width="100%" src="assets/pro/toolkit-light.svg" alt="Languages, machine learning, data, web, design, databases and tools">
+</picture>
+
+<p align="right"><sub>Tools I use and explore across coursework and projects.</sub></p>
+
+## Hackathons
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/hackathons-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/hackathons-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/hackathons-dark.svg">
+  <img width="100%" src="assets/pro/hackathons-light.svg" alt="NavaNIEti 2026, Smart India Hackathon 2025 finalist, Inceptrix finalist 2024 and 2025">
+</picture>
+
+## Education and research
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/education-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/education-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/education-dark.svg">
+  <img width="100%" src="assets/pro/education-light.svg" alt="Jain University, B.Tech in Computer Science and Engineering (AI and ML), 2024 to present">
+</picture>
 
 ## Activity
 
@@ -127,4 +174,13 @@ For one concrete result from each of six builds, read my [field notes](https://g
 
 ## Contact
 
-Working on an applied AI or data product? I’d be glad to hear about it: [om.n.solanki49@gmail.com](mailto:om.n.solanki49@gmail.com)
+<a href="mailto:om.n.solanki49@gmail.com">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/pro/contact-dark-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/pro/contact-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pro/contact-dark.svg">
+  <img width="100%" src="assets/pro/contact-light.svg" alt="Open to collaboration. Email om.n.solanki49@gmail.com">
+</picture>
+</a>
+
+<p align="center"><a href="https://solanki-portfolio-v4.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/solanki-om-b89793330/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://x.com/Om_solanki49">X</a></p>
