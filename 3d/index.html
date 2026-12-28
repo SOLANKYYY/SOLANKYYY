@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Om Solanki · night scene</title>
+<style>
+  body{margin:0;background:#05060d;color:#e6e9ff;font:15px/1.5 system-ui,sans-serif}
+  main{max-width:1400px;margin:0 auto;padding:12px}
+  canvas{display:block;width:100%;height:auto;aspect-ratio:12/5;border-radius:14px;touch-action:none;cursor:grab}
+  #status{padding:8px 2px;color:#9aa3cc}
+  .fx{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+  .fx label{border:1px solid #2a3358;border-radius:999px;padding:6px 14px;cursor:pointer;user-select:none}
+  .fx label:has(:checked){border-color:#22d3ee;background:#0d2233}
+  .fx input{accent-color:#22d3ee;margin:0 6px 0 0}
+  a{color:#67e8f9}
+</style>
+<main>
+  <canvas id="c" width="1200" height="500" aria-label="A 3D night scene with the name Om Solanki, a glowing core, a city and a wet reflective floor"></canvas>
+  <div id="status">Loading the scene…</div>
+  <div class="fx" id="fx"></div>
+  <p>Drag to look around. <a href="https://github.com/SOLANKYYY">Back to my GitHub</a></p>
+  <p style="color:#6b739c;font-size:13px">Built with three.js. Night HDRI from Poly Haven (CC0). Font: Space Grotesk (OFL).</p>
+</main>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"}}</script>
+<script type="module">
+import { createScene, LOOP } from './scene.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+const canvas = document.getElementById('c'), status = document.getElementById('status');
+const NAMES = [['highpoly','High-poly mesh'],['textures','Texture mapping'],['instancing','GPU instancing'],['hdri','Night HDRI'],['pbr','PBR materials'],
+  ['bloom','Emissive maps with bloom'],['volumetric','Volumetric light'],['reflection','Planar reflections'],['particles','Particle system'],['motionblur','Motion blur']];
+try {
+  const s = await createScene(canvas, { live: true });
+  const orbit = new OrbitControls(s.camera, canvas);
+  s.camera.position.set(0, 2.1, 11.3); orbit.target.copy(s.target); orbit.enablePan = false; orbit.enableZoom = false;
+  orbit.minPolarAngle = 1.15; orbit.maxPolarAngle = 1.6; orbit.minAzimuthAngle = -.55; orbit.maxAzimuthAngle = .55;
+  orbit.addEventListener('start', () => s.setFree());
+  for (const [key, label] of NAMES) {
+    const l = document.createElement('label'); l.innerHTML = `<input type="checkbox" checked>${label}`;
+    l.firstChild.addEventListener('change', e => s.toggle(key, e.target.checked));
+    document.getElementById('fx').append(l);
+  }
+  status.textContent = `${s.triangles().toLocaleString('en-US')} triangles in the core. Switch any effect off to see what it adds.`;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  s.renderer.setAnimationLoop(ms => { orbit.update(); s.render(still ? 1.2 : (ms / 1000) % LOOP); });
+  window.ready = true;
+} catch (err) {
+  status.textContent = 'This device could not start the 3D scene. ' + err.message;
+}
+</script>
+</html>
