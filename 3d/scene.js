@@ -8,6 +8,7 @@ import { Reflector } from 'three/addons/objects/Reflector.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { FullScreenQuad } from 'three/addons/postprocessing/Pass.js';
 import HDRI from './night.exr.js'; // "night" from @pmndrs/assets (Poly Haven, CC0)
+import { hdriLighting } from './lights.js';
 
 export const LOOP = 6; // seconds; every motion below repeats exactly after this
 const TAU = Math.PI * 2, W0 = TAU / LOOP;
@@ -83,12 +84,14 @@ export async function createScene(canvasEl, { width = 1200, height = 500, live =
   // 4. night HDRI: background and image-based lighting
   const hdri = await new EXRLoader().loadAsync(HDRI);
   hdri.mapping = THREE.EquirectangularReflectionMapping;
-  scene.background = hdri; scene.environment = hdri;
-  scene.backgroundIntensity = .34; scene.environmentIntensity = 1.6;
-  scene.backgroundRotation.set(-.42, Math.PI * .5, 0); scene.environmentRotation.copy(scene.backgroundRotation);
+  scene.background = hdri;
+  scene.backgroundIntensity = .42;
+  scene.backgroundRotation.set(-.42, Math.PI * .5, 0);
+  const lighting = hdriLighting(renderer, hdri, scene.backgroundRotation);
+  scene.environment = lighting; scene.environmentIntensity = .95;
 
-  scene.add(new THREE.HemisphereLight(0x6677ff, 0x120a1e, .5));
-  const moon = new THREE.DirectionalLight(0xbfd3ff, 1.2); moon.position.set(-6, 8, 6); scene.add(moon);
+  scene.add(new THREE.HemisphereLight(0x6677ff, 0x120a1e, .2));
+  const moon = new THREE.DirectionalLight(0xbfd3ff, .45); moon.position.set(-6, 8, 6); scene.add(moon);
 
   // ---------- 1, 2, 5, 6. the core: high-poly, textured, PBR, emissive ----------
   const uTime = { value: 0 };
@@ -126,7 +129,7 @@ export async function createScene(canvasEl, { width = 1200, height = 500, live =
 
   // ---------- 3. instancing: two rings of shards round the core ----------
   const shardGeo = new THREE.OctahedronGeometry(.055), M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), P = new THREE.Vector3(), S = new THREE.Vector3(), C = new THREE.Color();
-  const metalShard = new THREE.MeshStandardMaterial({ metalness: 1, roughness: .18, envMapIntensity: 2 });
+  const metalShard = new THREE.MeshStandardMaterial({ metalness: 1, roughness: .18, envMapIntensity: 1.25 });
   const glowShard = new THREE.MeshBasicMaterial({ color: new THREE.Color(1, 1, 1) });
   function ring(count, mat, radius, spread, tiltX, tiltZ, dir, hdr) {
     const mesh = new THREE.InstancedMesh(shardGeo, mat, count), data = [];
@@ -156,7 +159,7 @@ export async function createScene(canvasEl, { width = 1200, height = 500, live =
   const city = [1, 2, 3, 4].map(level => {
     const g = new THREE.BoxGeometry(1, 1, 1); g.translate(0, .5, 0);
     const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i), uv.getY(i) * level * .55);
-    const m = new THREE.MeshStandardMaterial({ color: 0x0b1022, metalness: .7, roughness: .35, emissive: 0xffffff, emissiveMap: tex(win, true), emissiveIntensity: .9 });
+    const m = new THREE.MeshStandardMaterial({ color: 0x0b1022, metalness: .7, roughness: .3, envMapIntensity: .55, emissive: 0xffffff, emissiveMap: tex(win, true), emissiveIntensity: .9 });
     const n = 90, mesh = new THREE.InstancedMesh(g, m, n);
     for (let i = 0; i < n; i++) {
       const z = range(-34, -13), x = range(-30, 30), hgt = level * range(.42, .72) * (1 + .35 * Math.max(0, -z - 20) / 14);
@@ -170,7 +173,9 @@ export async function createScene(canvasEl, { width = 1200, height = 500, live =
   const text = (str, size, depth) => new TextGeometry(str, { font, size, depth, curveSegments: 8, bevelEnabled: true, bevelThickness: depth * .12, bevelSize: size * .012, bevelSegments: 3 });
   const probe = text('SOLANKI', 1, .1); probe.computeBoundingBox(); const size = 5.9 / (probe.boundingBox.max.x - probe.boundingBox.min.x);
   const side = new THREE.MeshStandardMaterial({ color: 0x6f7ccf, metalness: 1, roughness: .22, envMapIntensity: 2 });
-  const face = new THREE.MeshBasicMaterial({ vertexColors: true, fog: false });
+  const face = new THREE.MeshPhysicalMaterial({ vertexColors: true, metalness: .85, roughness: .18, clearcoat: .7, clearcoatRoughness: .07, envMapIntensity: 1.6,
+    emissive: 0xffffff, emissiveIntensity: .34, fog: false });
+  face.onBeforeCompile = s => { s.fragmentShader = s.fragmentShader.replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n totalEmissiveRadiance *= vColor.rgb;'); };
   const stops = [new THREE.Color(0x35d8f2), new THREE.Color(0x9d7bff), new THREE.Color(0xf472b6)];
   function word(str, y, gradient) {
     const g = text(str, size, .24); g.computeBoundingBox(); const bb = g.boundingBox, p = g.attributes.position, col = new Float32Array(p.count * 3), c = new THREE.Color();
@@ -200,7 +205,7 @@ export async function createScene(canvasEl, { width = 1200, height = 500, live =
   const tiles = canvas(256, 256, (g, w) => { g.fillStyle = '#000'; g.fillRect(0, 0, w, w); g.strokeStyle = '#2b55a8'; g.lineWidth = 3; g.strokeRect(0, 0, w, w); });
   const ground = new THREE.Mesh(new THREE.PlaneGeometry(120, 80), new THREE.MeshStandardMaterial({
     color: 0x070a15, metalness: .35, roughness: .55, normalMap: tex(normalFrom(rough, 1.2), false, 30, 20), transparent: true,
-    alphaMap: tex(wet, false, 7, 5), emissive: 0xffffff, emissiveMap: tex(tiles, true, 80, 53), emissiveIntensity: .55, envMapIntensity: .25 }));
+    alphaMap: tex(wet, false, 7, 5), emissive: 0xffffff, emissiveMap: tex(tiles, true, 80, 53), emissiveIntensity: .55, envMapIntensity: .28 }));
   ground.rotation.x = -Math.PI / 2; ground.position.set(0, .004, -20); scene.add(ground);
 
   // ---------- 9. particles ----------
@@ -272,6 +277,7 @@ export async function createScene(canvasEl, { width = 1200, height = 500, live =
 
   function update(t) {
     uTime.value = t % LOOP;
+    scene.environmentRotation.y = .24 * Math.sin(t * W0);
     const s = Math.sin(t * W0), c = Math.cos(t * W0);
     if (!free) { camera.position.set(.34 * s, 2.05 + .07 * c, 11.3); camera.lookAt(target); }
     core.rotation.set(.18 * s, t * W0, 0);
@@ -317,7 +323,7 @@ export async function createScene(canvasEl, { width = 1200, height = 500, live =
     if (name === 'textures') { for (const [k, m] of Object.entries(maps)) coreMat[k] = value ? m : null; coreMat.emissive.set(value ? 0xffffff : 0x000000); coreMat.needsUpdate = true; }
     if (name === 'pbr') core.material = value ? coreMat : flat;
     if (name === 'instancing') { rings.forEach(r => r.visible = value); city.forEach(m => m.visible = value); }
-    if (name === 'hdri') { scene.background = value ? hdri : new THREE.Color(0x05060d); scene.environment = value ? hdri : null; }
+    if (name === 'hdri') { scene.background = value ? hdri : new THREE.Color(0x05060d); scene.environment = value ? lighting : null; }
     if (name === 'reflection') { mirror.visible = value; ground.material.transparent = value; ground.material.needsUpdate = true; }
     if (name === 'particles') dust.visible = stars.visible = value;
   }
